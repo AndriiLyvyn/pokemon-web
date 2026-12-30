@@ -5,7 +5,7 @@ A simple Pokémon Explorer website built with HTML, CSS and JavaScript. Browse a
 
 ## Live Demo
 
-[View PokémonDex Website](frabjous-eclair-43e8b2.netlify.app)
+[View PokémonDex Website](https://frabjous-eclair-43e8b2.netlify.app)
 
 ## Features
 
