@@ -1,15 +1,26 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PokemonDex</title>
-</head>
-<body>
-    
-    <h1>PokemonDex</h1>
-    <img src="imagePokemon" alt="pokemonName">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <script src="/script.js"></script>
-</body>
+    <link rel="stylesheet" href="./style.css" />
+
+    <title>PokemonDex</title>
+  </head>
+  <body>
+    <h1>PokemonDex</h1>
+
+    <div class="search-container">
+      <input type="text" id="pokemonFilter" placeholder="Search Pokémon..." />
+      <button id="btnFilter">Search</button>
+    </div>
+
+    <ul id="pokemonList"></ul>
+
+    <p id="noResults"></p>
+
+    <div id="pagination"></div>
+    <script type="module" src="./script.js"></script>
+  </body>
 </html>
