@@ -2,6 +2,11 @@
 
 A simple Pokémon Explorer website built with HTML, CSS and JavaScript. Browse and search for the original 151 Pokémon from Generation 1.
 
+
+## Live Demo
+
+[View PokémonDex Website](frabjous-eclair-43e8b2.netlify.app)
+
 ## Features
 
 - Displays the original 151 Pokémon.
